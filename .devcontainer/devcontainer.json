@@ -19,7 +19,7 @@
     // "postCreateCommand": "npm install", 
 
     "features": {
-        "ghcr.io/devcontainers/features/node:1": {},
+        "ghcr.io/devcontainers/features/node:2": {},
         "ghcr.io/itsmechlark/features/postgresql:1": {}
     }
 }
